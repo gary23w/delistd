@@ -1,5 +1,54 @@
 # Changelog
 
+## [3.8.0](https://github.com/drumandbytes/delistd/compare/v3.7.0...v3.8.0) (2026-12-20)
+
+
+### Features
+
+* **brokers:** add an optional search_url field with validation and a link builder ([aa5c167](https://github.com/drumandbytes/delistd/commit/aa5c16778097a932a2716810a0b6b8305dcb9a14))
+* **brokers:** add the ai-provider category and verified AI company entries ([8cd90b1](https://github.com/drumandbytes/delistd/commit/8cd90b125f3eb01e7103ddf4c00b1dce82444872))
+* **brokers:** add the verified Whitepages search link ([39c4e31](https://github.com/drumandbytes/delistd/commit/39c4e3199ad2ee19828632cfc608a77ac7f78cbd))
+* **brokers:** add xAI, Midjourney and Perplexity, and update Meta AI contacts ([87c420f](https://github.com/drumandbytes/delistd/commit/87c420fa6dea5ff31b8845fc089af8893a934ba1))
+* **cli:** add delistd listed to open search links and record still-listed checks ([e81c666](https://github.com/drumandbytes/delistd/commit/e81c666682c1bb237979f92451acb0c6dc8a9b34))
+* **config:** make AI providers opt-in with options.ai_providers ([4e74b76](https://github.com/drumandbytes/delistd/commit/4e74b764e9585821f9ef7d9a56fb41241d4efea7))
+* **config:** warn when a setup relies on something Delistd 4.0 removes ([d636860](https://github.com/drumandbytes/delistd/commit/d636860f08b7a95a9f784346d4ea2c955b05cbd1))
+* **history:** record still-listed checks and shorten the resend wait after a listed one ([a57b525](https://github.com/drumandbytes/delistd/commit/a57b525f2516324df8ca29cd888257450d4f7881))
+* **letters:** add an English GDPR letter for AI providers ([78c5aac](https://github.com/drumandbytes/delistd/commit/78c5aac88124b0f120bbe0b35bedafa4fec49391))
+* **mcp:** declare action, outcome and profile_field as enums in the input schemas ([c7e9c7b](https://github.com/drumandbytes/delistd/commit/c7e9c7ba65aadeb36b423c105ad472501b82c185))
+* **mcp:** declare output schemas and pin the tool surface with a golden test ([94a588f](https://github.com/drumandbytes/delistd/commit/94a588fceba82c278505cb0805a67c1a2aa8fe96))
+* **mcp:** express exactly-one-of and the batch size limits in the input schemas ([4e022c0](https://github.com/drumandbytes/delistd/commit/4e022c0328eb46a0eca44d30820b79c2be8e1bba))
+* **web:** check if still listed from the Brokers page, with a listed-again badge and dashboard counts ([e209f88](https://github.com/drumandbytes/delistd/commit/e209f884d0b8a435e1f2280813808bd8d3fc493d))
+* **web:** point California residents to DROP in the template setting and document it ([9af7506](https://github.com/drumandbytes/delistd/commit/9af75065e530374249c02498a140ce2dee4b24d9))
+
+
+### Bug Fixes
+
+* **authorities:** drop the unconfirmed article numbers from the Indonesia identity note ([2de1fc1](https://github.com/drumandbytes/delistd/commit/2de1fc1bc18263bb9b767673d46562bc02ceb6ff))
+* **brokers:** make Clearview form-only and correct the PimEyes opt-out URL ([55b1f71](https://github.com/drumandbytes/delistd/commit/55b1f7176fb46feea2d68b0ab634391c03ff539f))
+* **history:** resolve a relative database path before building the SQLite URI ([8f22701](https://github.com/drumandbytes/delistd/commit/8f227019df3db5e31fb91b95bbc89bfcc7eb645b))
+* **i18n:** correct the still-listed UI wording after the native-style language review ([b24bd73](https://github.com/drumandbytes/delistd/commit/b24bd73467d301fcb386c03aee307c879053c6fe))
+* **i18n:** use a neutral Japanese term for the shared History page strings ([ce479ad](https://github.com/drumandbytes/delistd/commit/ce479ade95efee0913e19dbd2510b47cf97c92d7))
+* **i18n:** use the neutral complaint-document wording in the remaining Japanese strings ([baa41d2](https://github.com/drumandbytes/delistd/commit/baa41d295c7b68bdbeb34c61f1f36e25a2821c1d))
+* **letters:** name the Japan complaint output a phone memo in the file name and CLI hint ([b95dcc9](https://github.com/drumandbytes/delistd/commit/b95dcc986edab034848709d7d64ba054acdf6fa8))
+* **listed:** sanitize listing-check notes in one place ([d532212](https://github.com/drumandbytes/delistd/commit/d532212bb973444cb3f6f297ab594a1867f47aaf))
+* **mcp:** advertise arrays and objects in results, not null unions ([01c9660](https://github.com/drumandbytes/delistd/commit/01c96608fb2946fbf040ec3c6d8843e2f88c262d))
+* **mcp:** drop ui_task_id from tool results ([95d0297](https://github.com/drumandbytes/delistd/commit/95d02974991d08c262ad4c161d508f4c8d3e5909))
+* **mcp:** give list_brokers a stable snake_case output ([163259c](https://github.com/drumandbytes/delistd/commit/163259cfe65a03112dc2d65ec22a5d645969e221))
+* **mcp:** keep tool schemas plain so every client accepts them ([eb4d96d](https://github.com/drumandbytes/delistd/commit/eb4d96d47c92344e2a4dfc6fe28b9946b24f0b74))
+* **mcp:** leave next_offset out on the last page of a list ([433a369](https://github.com/drumandbytes/delistd/commit/433a3692d1aaf86d538c1708cbcea35ae6f2537e))
+* **mcp:** name the batch id batch_id everywhere ([c86c2d8](https://github.com/drumandbytes/delistd/commit/c86c2d8b3021e032f1bb1cda1ff6effc70e3fcdd))
+* **mcp:** refuse mcp approve unless stdin is a real terminal ([667f3af](https://github.com/drumandbytes/delistd/commit/667f3afc24b4e3f55064563a6f31b2290175419d))
+* **mcp:** rename send_request to send_email and give it one result shape ([7825cb8](https://github.com/drumandbytes/delistd/commit/7825cb8ac3ca6d04e96d49c70851f7605d471fee))
+* **mcp:** say who the retry reason is for and drop the missing decline path ([4feeb3b](https://github.com/drumandbytes/delistd/commit/4feeb3b567455ab6e3249b976ed91298390d0ff6))
+* **site:** correct the DROP deadline to 45 days in the ignored-broker guide ([52f1ed7](https://github.com/drumandbytes/delistd/commit/52f1ed761b6c1eeb95bccf5509fed68d7d2c8bdd))
+* **site:** keep the header on one line at 1280 px in every language ([a48ffc6](https://github.com/drumandbytes/delistd/commit/a48ffc64eace2ba71562a495cbd816e24363b355))
+* **site:** keep the Japanese header on one line at 1024 px ([ada8298](https://github.com/drumandbytes/delistd/commit/ada82980caf8f24e10ee808c27ce6dff67ab4ce5))
+* **web:** keep an open Check if listed panel open when the broker list is searched or filtered ([da70d82](https://github.com/drumandbytes/delistd/commit/da70d82d0c896755ff3ecfbc1ad22cf13f686dc3))
+* **web:** remove the unused send-history confirm string ([7c491e5](https://github.com/drumandbytes/delistd/commit/7c491e5ee5d3808b0b3630e3853a7251a7ea0f39))
+* **web:** show the still-listed check date as ISO 8601 so translated lines no longer carry an English date ([badc556](https://github.com/drumandbytes/delistd/commit/badc5562c476f49841fd6e8ae684389ffc2a6c94))
+* **web:** write the other Danger Zone labels in sentence case ([b5726d1](https://github.com/drumandbytes/delistd/commit/b5726d15a10ceb8df286c0ecff85533da291705d))
+* **web:** write the still-listed Danger Zone label in sentence case ([0151761](https://github.com/drumandbytes/delistd/commit/0151761b32dc2c333e851263b590286a44a94ea0))
+
 ## [3.7.0](https://github.com/drumandbytes/delistd/compare/v3.6.0...v3.7.0) (2026-12-20)
 
 
